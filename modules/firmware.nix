@@ -1,0 +1,9 @@
+{...}:
+
+{
+  ################
+  ## Firmware
+  ################
+
+  hardware.enableRedistributableFirmware = true;
+}
