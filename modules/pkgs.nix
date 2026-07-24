@@ -12,9 +12,16 @@
     gh
     gcc
     gnumake
+    clang
+    gdb
+    valgrind
+    python3
+    gnumake
+    cmake
 
     # Editors
     neovim
+    zed-editor
 
     # Utilities
     wget
